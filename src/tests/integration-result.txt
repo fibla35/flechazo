@@ -1,0 +1,15 @@
+PASS normal default and curated onboarding
+PASS launch has independent level save
+PASS exact undo after legal move
+PASS exact undo after crash
+PASS mode switch preserves campaign
+PASS undo preserves coins and inventory from a different mode
+PASS exact typed-array and gate serialization
+PASS clear wins pays once
+PASS first mural finishes in 8 levels
+PASS daily date and once-only reward
+PASS bonus challenge paid and stored
+PASS wardrobe has accessible real selections
+PASS fog first tap is free
+PASS rotate blocked board recovery
+RESULT 14/14

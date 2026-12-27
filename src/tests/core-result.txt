@@ -1,0 +1,23 @@
+{"diff":"facil","levels":314,"curated":[1,2,3,15],"maxMs":27.28,"fallback":0,"countdownIssues":[],"rotDead":6}
+{"diff":"normal","levels":314,"curated":[1,2,3,15],"maxMs":33.48,"fallback":0,"countdownIssues":[],"rotDead":7}
+{"diff":"dificil","levels":314,"curated":[1,2,3,15],"maxMs":78.17,"fallback":0,"countdownIssues":[],"rotDead":8}
+{"diff":"experto","levels":314,"curated":[1,2,3,15],"maxMs":217.79,"fallback":0,"countdownIssues":[],"rotDead":8}
+PASS 1256 campaign boards and 366 daily boards
+1 C1 4 5 5 null 5
+2 C2 5 5 8 null 8
+3 C3 5 6 10 null 10
+8 L2-8_normal 6 7 26 bomb 19
+12 L2-12_normal 7 8 38 ice 38
+15 C15 7 8 22 null 22
+20 L2-20_normal 8 9 46 portal 46
+30 L2-30_normal 8 9 41 rot 41
+40 L2-40_normal 8 9 44 mirror 44
+50 L2-50_normal 8 10 50 null 47
+55 L2-55_normal 8 9 40 chain 39
+65 L2-65_normal 8 9 45 lock 45
+75 L2-75_normal 8 9 47 star 47
+90 L2-90_normal 9 10 57 walls 57
+100 L2-100_normal 9 12 66 fog 66
+120 L2-120_normal 9 11 60 gates 60
+140 L2-140_normal 9 11 56 boxes 56
+160 L2-160_normal 9 11 57 cd 57

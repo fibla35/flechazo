@@ -1,18 +1,15 @@
 {
   "name": "flechazo",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Flechazo: puzle de flechas con murales coleccionables",
   "dependencies": {
-    "@capacitor/android": "^6.2.3",
-    "@capacitor/app": "^6.0.3",
-    "@capacitor/cli": "^6.2.3",
-    "@capacitor/core": "^6.2.3"
+    "@capacitor/android": "^8.3.7",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.3.7"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^8.3.7"
   }
 }

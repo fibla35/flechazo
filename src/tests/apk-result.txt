@@ -1,0 +1,2 @@
+v2 signature verified: b05e05485897b8047d30ab5038c04875bf3dd9dd4481ad2914f8ff2e6a58621e
+ZIP integrity, data and stored-entry alignment OK: 19676543
